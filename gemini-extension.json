@@ -1,0 +1,30 @@
+{
+    "name": "sdd",
+    "version": "0.0.1",
+    "mcpServers": [
+        {
+            "path": "dist/index.js"
+        }
+    ],
+    "commands": [
+        {
+            "path": "commands/init.toml"
+        },
+        {
+            "path": "commands/principals.toml"
+        },
+        {
+            "path": "commands/specify.toml"
+        },
+        {
+            "path": "commands/plan.toml"
+        },
+        {
+            "path": "commands/tasks.toml"
+        },
+        {
+            "path": "commands/implement.toml"
+        }
+    ],
+    "contextFileName": "GEMINI.md"
+}
