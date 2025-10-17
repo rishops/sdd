@@ -6,7 +6,7 @@ This extension provides a native Spec-Driven Development (SDD) workflow in the G
 
 The SDD workflow consists of the following steps:
 
-1.  **Initialize a new project:** Use the `/init` command to create a new SDD project.
+1.  **Initialize a new project:** Use the `/scaffold` command to create a new SDD project.
 2.  **Define the principles:** Use the `/principals` command to open the `GEMINI.md` file and define the project's principles.
 3.  **Define the specification:** Use the `/specify` command to open the `SPEC.md` file and define the project's specification.
 4.  **Generate a plan:** Use the `/plan` command to generate a `PLAN.md` file from the specification.
@@ -15,7 +15,7 @@ The SDD workflow consists of the following steps:
 
 ## Commands
 
-### `/init <project-name>`
+### `/scaffold <project-name>`
 
 Initializes a new SDD project in a directory with the given name.
 

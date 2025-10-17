@@ -1,1 +1,3 @@
-prompt = "/plan"
+name = "plan"
+description = "Generates a plan from the specification."
+tool = "plan"

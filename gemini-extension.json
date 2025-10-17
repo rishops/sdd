@@ -8,7 +8,7 @@
     ],
     "commands": [
         {
-            "path": "commands/init.toml"
+            "path": "commands/scaffold.toml"
         },
         {
             "path": "commands/principals.toml"

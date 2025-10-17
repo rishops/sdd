@@ -5,13 +5,16 @@ import open from 'open';
 
 export default class SddExtension {
     @tool('Initializes a new spec-driven development project.')
-    async init(project: string): Promise<string> {
+    async scaffold(project: string): Promise<string> {
         try {
-            const projectPath = path.join(process.cwd(), project);
-            if (fs.existsSync(projectPath)) {
-                return `Error: Project directory '${project}' already exists.`
+            let projectPath = process.cwd();
+            if (project !== 'here' && project !== '.') {
+                projectPath = path.join(projectPath, project);
+                if (fs.existsSync(projectPath)) {
+                    return `Error: Project directory '${project}' already exists.`
+                }
+                fs.mkdirSync(projectPath);
             }
-            fs.mkdirSync(projectPath);
 
             const templateDir = path.join(__dirname, '..', 'templates');
             const templates = fs.readdirSync(templateDir);
@@ -22,6 +25,9 @@ export default class SddExtension {
                 fs.copyFileSync(sourcePath, destPath);
             }
 
+            if (project === 'here' || project === '.') {
+                return `Successfully initialized project in the current directory.`;
+            }
             return `Successfully initialized project: ${project}`;
         } catch (error) {
             return `Error initializing project: ${(error as Error).message}`;

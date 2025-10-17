@@ -1,1 +1,3 @@
-prompt = "/implement {{args}}"
+name = "implement"
+description = "Implements a specific task."
+tool = "implement"

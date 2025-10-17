@@ -20,7 +20,7 @@ Leverage AI coding assistants to help with the implementation of tasks. The AI s
 
 ## Development Workflow
 
-1.  **`/init`**: Initialize a new project.
+1.  **`/scaffold`**: Initialize a new project.
 2.  **`/principals`**: Define the project's principles in this file.
 3.  **`/specify`**: Define the project's specification in `SPEC.md`.
 4.  **`/plan`**: Generate a plan from the specification.

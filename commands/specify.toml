@@ -1,1 +1,3 @@
-prompt = "/specify"
+name = "specify"
+description = "Opens the specification file for editing."
+tool = "specify"

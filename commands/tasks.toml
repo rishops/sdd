@@ -1,1 +1,3 @@
-prompt = "/tasks"
+name = "tasks"
+description = "Generates tasks from the plan."
+tool = "tasks"

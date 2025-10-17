@@ -1,0 +1,3 @@
+name = "scaffold"
+description = "Initializes a new spec-driven development project."
+tool = "scaffold"

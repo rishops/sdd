@@ -1,1 +1,3 @@
-prompt = "/principals"
+name = "principals"
+description = "Opens the principles file for editing."
+tool = "principals"
