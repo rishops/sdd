@@ -6,11 +6,21 @@ This extension brings a native Spec-Driven Development (SDD) workflow to the Gem
 
 This extension provides a structured workflow for developing software based on a specification. It guides you through initializing a project, defining principles, creating a specification, planning the implementation, breaking it down into tasks, and finally, implementing those tasks with AI assistance.
 
+## The Spec-Driven Development Methodology
+
+Spec-Driven Development (SDD) is a software development methodology where the specification is the central artifact that drives the entire development process. The key principles of SDD are:
+
+*   **The Specification is the Source of Truth:** The specification is a detailed document that describes the features, requirements, and behavior of the software. It is the single source of truth for the entire team.
+*   **Plan-First:** Before any code is written, a detailed technical plan is generated from the specification. This plan outlines the architecture, components, data models, and other technical details.
+*   **Task-Oriented Workflow:** The plan is broken down into small, actionable tasks. Each task represents a single unit of work that can be implemented and tested independently.
+*   **AI-Assisted Implementation:** AI coding assistants are used to help with the implementation of tasks. The AI is guided by the specification and the plan to ensure that the implementation is consistent with the requirements.
+
 ## Prerequisites
 
 -   [Gemini CLI](https://geminicli.com/docs/installation)
 -   Node.js (v16 or higher)
 -   npm (v8 or higher)
+-   Git
 
 ## Installation
 
@@ -34,10 +44,10 @@ gemini extension install .
 
 The SDD workflow is composed of a series of commands that guide you through the development process:
 
-1.  **Scaffold a new project:**
-    Use the `/scaffold` command to create a new SDD project. This will create a new directory with the project name and scaffold the necessary files.
+1.  **Scaffold a new feature:**
+    Use the `/scaffold` command to create a new feature branch and directory. This will also create the initial set of specification and planning documents.
     ```bash
-    /scaffold <project-name>
+    /scaffold "My New Feature"
     ```
 
 2.  **Define the principles:**
@@ -47,27 +57,27 @@ The SDD workflow is composed of a series of commands that guide you through the 
     ```
 
 3.  **Define the specification:**
-    Use the `/specify` command to open the `SPEC.md` file. Here, you will define the detailed specification of what you are building.
+    Use the `/specify` command to open the `SPEC.md` file. Here, you will define the detailed specification of what you are building. Use user stories, acceptance criteria, and non-functional requirements to create a comprehensive specification.
     ```bash
     /specify
     ```
 
 4.  **Generate a plan:**
-    Use the `/plan` command to generate a `PLAN.md` file from your specification. This plan will outline the technical implementation details.
+    Use the `/plan` command to generate a `PLAN.md` file from your specification. This command uses the AI to create a technical implementation plan based on your specification.
     ```bash
     /plan
     ```
 
 5.  **Generate tasks:**
-    Use the `/tasks` command to break down the plan into actionable tasks in a `TASKS.md` file.
+    Use the `/tasks` command to break down the plan into actionable tasks in a `TASKS.md` file. This command also uses the AI to generate the tasks.
     ```bash
     /tasks
     ```
 
 6.  **Implement tasks:**
-    Use the `/implement` command to get assistance with implementing a specific task from your `TASKS.md` file.
+    Use the `/implement` command to get assistance with implementing a specific task from your `TASKS.md` file. The AI will generate the code for the specified task.
     ```bash
-    /implement <task-number>
+    /implement T001
     ```
 
 ## Development
